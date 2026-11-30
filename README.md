@@ -14,7 +14,7 @@ A beginner-friendly portfolio documenting hands-on cybersecurity labs for entry-
 | Project | Focus | Status |
 |---|---|---|
 | [01 - Wazuh SIEM Home Lab](./01-wazuh-siem-home-lab/) | SIEM setup, log collection, alert review | Planned |
-| [02 - Windows Failed Login Investigation](./02-windows-failed-login-investigation/) | Windows Event Logs, authentication events | Planned |
+| [02 - Windows Failed Login Investigation](./02-windows-failed-login-investigation/) | Windows Event Logs, authentication events | In progress |
 | [03 - Phishing Email Investigation](./03-phishing-email-investigation/) | Email analysis, indicators of compromise | Planned |
 | [04 - Wireshark Network Analysis](./04-wireshark-network-analysis/) | Packet analysis, network protocols | Planned |
 | [05 - Threat Intelligence and IOC Investigation](./05-threat-intelligence-ioc-investigation/) | IOC research and context | Planned |
