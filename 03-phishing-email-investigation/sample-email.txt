@@ -1,0 +1,31 @@
+SIMULATED TRAINING EMAIL — NOT A REAL MESSAGE
+All domains below use the reserved .invalid namespace.
+
+From: Microsoft Account Security <security-alert@micros0ft-example.invalid>
+To: employee@example.invalid
+Reply-To: support@unknown-example.invalid
+Return-Path: bounce@unknown-example.invalid
+Received: from mail.unknown-example.invalid (203.0.113.25)
+Authentication-Results: spf=fail; dkim=fail; dmarc=fail
+Subject: URGENT: Your Microsoft Account Will Be Suspended!
+
+Dear User,
+
+We detected unusual activity on your Microsoft account.
+
+Your account will be suspended within 24 hours unless you verify your account immediately.
+
+Click the link below to restore your account:
+hxxp://micros0ft-example[.]invalid/verify
+
+Failure to verify your account may result in account suspension.
+
+Thank you,
+Microsoft Security Team
+
+ANALYST SAFETY NOTES
+- This sample is fictional and created for training.
+- The domains are placeholders under .invalid; do not attempt to visit them.
+- 203.0.113.25 is a documentation-only IP address.
+- Authentication results are invented for this exercise.
+- Do not treat this sample as a real indicator of compromise.
