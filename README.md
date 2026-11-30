@@ -38,6 +38,6 @@ Each project should include:
 7. Lessons learned and next steps
 
 ## About
-I am building practical cybersecurity skills for an entry-level SOC Analyst role. This repository will grow as I complete and document each lab.
+I am building practical cybersecurity skills for a SOC Analyst role. This repository will grow as I complete and document each lab.
 
 **Safety and accuracy:** Never publish passwords, API keys, private information, or confidential logs. Only report results you personally observed; do not invent findings or screenshots.
