@@ -10,7 +10,7 @@ Review protocol distribution, endpoints, DNS, TCP behavior, and TLS-related traf
 - Final packet count reported in Statistics → Capture File Properties: **786**.
 - Earlier preliminary count: 536. Confirm both readings came from the same PCAP before treating the discrepancy as resolved.
 - Protocols observed: IPv4, IPv6, TCP, UDP, DNS, ARP, ICMP, TLS.
-- Reported counts: TCP 362; DNS 8; UDP 11; ARP 4; ICMP 90; TLS 362.
+- Reported counts: TCP 652; DNS 8; UDP 11; ARP 4; ICMP 90; TLS 362.
 - Endpoints: 26 IPv4 endpoints; highest-traffic endpoint labelled Endpoint A (address withheld).
 - TCP conversations: 41.
 - DNS: 8 packets; both queries and responses observed; reported name length 24 and 3 labels. Exact response code(s) need rechecking; notes conflict between NOERROR and “Other response code.”
@@ -20,7 +20,7 @@ Review protocol distribution, endpoints, DNS, TCP behavior, and TLS-related traf
 - The `tcp.port == 443` result showed TLS in the Protocol column. However, the separate `tls`, Client Hello, and Server Hello filters returned no results. SNI and TLS version were not identified.
 
 ## Count interpretation and validation
-Protocol Hierarchy counts can overlap across encapsulated layers. TLS is carried over TCP, and DNS may be carried over UDP or TCP. Do not add all reported counts as if they were independent packet groups. TCP and TLS both being reported as 362 should be checked against the exact Protocol Hierarchy rows and Packets column. The earlier 536 count also needs comparison against the same file's final 786 count.
+Protocol Hierarchy counts can overlap across encapsulated layers. TLS is carried over TCP, and DNS may be carried over UDP or TCP. Do not add all reported counts as if they were independent packet groups. TCP is now reported as 652 while TLS is reported as 362 should be checked against the exact Protocol Hierarchy rows and Packets column. The earlier 536 count also needs comparison against the same file's final 786 count.
 
 ## Workflow
 1. Record capture provenance and file properties.
