@@ -21,7 +21,7 @@ Observed protocols: IPv4, IPv6, TCP, UDP, DNS, ARP, ICMP, TLS.
 
 | Protocol | Reported packets |
 |---|---:|
-| TCP | 362 |
+| TCP | 652 |
 | DNS | 8 |
 | UDP | 11 |
 | ARP | 4 |
@@ -30,7 +30,7 @@ Observed protocols: IPv4, IPv6, TCP, UDP, DNS, ARP, ICMP, TLS.
 
 The final total reported was 786. An earlier preliminary count was 536; this report uses the later Capture File Properties result, pending confirmation that both readings came from the same file.
 
-**Important:** Protocol counts can overlap across encapsulated layers. TLS is carried over TCP, and DNS may be carried over UDP or TCP. Do not sum these values as independent packet groups. TCP and TLS both being reported as 362 should be rechecked against the exact Protocol Hierarchy rows and Packets column before calculating percentages.
+**Important:** Protocol counts can overlap across encapsulated layers. TLS is carried over TCP, and DNS may be carried over UDP or TCP. Do not sum these values as independent packet groups. The corrected TCP count is 652 and the TLS count is 362. TLS is carried over TCP, so these are not independent packet groups. Confirm the hierarchy rows and Packets column before calculating percentages.
 
 ### 4.2 Endpoint and conversation review
 - IPv4 endpoints: 26
