@@ -6,7 +6,7 @@ This file summarizes the observations recorded during the Wireshark exercise. It
 - Final packet count from Capture File Properties: 786.
 - Earlier preliminary count: 536; confirm both counts came from the same PCAP.
 - Protocols observed: IPv4, IPv6, TCP, UDP, DNS, ARP, ICMP, TLS.
-- Reported counts: TCP 362; DNS 8; UDP 11; ARP 4; ICMP 90; TLS 362.
+- Reported counts: TCP 652; DNS 8; UDP 11; ARP 4; ICMP 90; TLS 362.
 - Protocol counts overlap across protocol layers; do not sum them as independent packet groups. TLS is carried over TCP.
 
 ## Endpoints and conversations
